@@ -1,0 +1,12 @@
+{
+  "appId": "com.mb.geoquizz.app",
+  "appName": "Geo Quizz",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0b3c6f"
+  },
+  "android": {
+    "backgroundColor": "#0b3c6f"
+  }
+}

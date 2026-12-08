@@ -1,0 +1,12 @@
+name = "geoquizz-push"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+BUNDLE_ID = "com.mb.geoquizz.app"
+FIREBASE_API_KEY = "AIzaSyCtM7CPpQ4vmH65czAn85CW4SxyWfcX8nc"
+
+# Remplace l'identifiant ci-dessous par celui du KV créé : npx wrangler kv namespace create PUSH
+[[kv_namespaces]]
+binding = "PUSH"
+id = "3190676d51624c44a75ad956b8d08545"

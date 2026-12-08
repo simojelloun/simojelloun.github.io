@@ -1,0 +1,30 @@
+{
+  "name": "geoquizz-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Geo Quizz - applications iOS et Android (Capacitor)",
+  "scripts": {
+    "www": "node build-www.mjs",
+    "ios:creer": "node build-www.mjs && npx cap add ios && node regler-ios.mjs && npx cap sync ios",
+    "ios:maj": "node build-www.mjs && npx cap sync ios",
+    "ios:ouvrir": "npx cap open ios",
+    "android:creer": "node build-www.mjs jeu && npx cap add android && node regler-android.mjs 1 1.1 && npx cap sync android",
+    "android:maj": "node build-www.mjs jeu && node regler-android.mjs && npx cap sync android",
+    "android:ouvrir": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^8.5.1",
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/ios": "^8.6.2",
+    "@capacitor/local-notifications": "^8.3.1",
+    "@capacitor/push-notifications": "^8.1.3",
+    "@capacitor/share": "^8.0.3",
+    "@capgo/capacitor-social-login": "^8.7.13",
+    "@revenuecat/purchases-capacitor": "^15.1.0"
+  }
+}
